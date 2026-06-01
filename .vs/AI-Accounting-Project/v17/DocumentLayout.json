@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\AI-Accounting-Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5C4F75CC-ECB8-D677-A8BA-C643CEE752D9}|backend-dotnet\\AccountingAPI\\AccountingAPI.csproj|d:\\ai-accounting-project\\backend-dotnet\\accountingapi\\accountingapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5C4F75CC-ECB8-D677-A8BA-C643CEE752D9}|backend-dotnet\\AccountingAPI\\AccountingAPI.csproj|solutionrelative:backend-dotnet\\accountingapi\\accountingapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountingAPI",
+              "DocumentMoniker": "D:\\AI-Accounting-Project\\backend-dotnet\\AccountingAPI\\AccountingAPI.csproj",
+              "RelativeDocumentMoniker": "backend-dotnet\\AccountingAPI\\AccountingAPI.csproj",
+              "ToolTip": "D:\\AI-Accounting-Project\\backend-dotnet\\AccountingAPI\\AccountingAPI.csproj",
+              "RelativeToolTip": "backend-dotnet\\AccountingAPI\\AccountingAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-01T14:43:34.132Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

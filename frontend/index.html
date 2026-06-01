@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AI Accounting Assistant</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">AI</div>
+          <div>
+            <strong>AI Accounting</strong>
+            <span>CA Review Workspace</span>
+          </div>
+        </div>
+
+        <nav class="nav-list" aria-label="Main">
+          <a href="#overview" class="active">Overview</a>
+          <a href="#transactions">Transactions</a>
+          <a href="#journals">Journal Entries</a>
+          <a href="#statements">Statements</a>
+        </nav>
+
+        <div class="system-status">
+          <span class="status-dot"></span>
+          <div>
+            <strong>Backend API</strong>
+            <span id="apiStatus">Checking...</span>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main-panel">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">AI CA Assistant MVP</p>
+            <h1>Company Accounting Review</h1>
+          </div>
+          <div class="actions">
+            <button id="loadSampleBtn" type="button">Load Sample</button>
+            <button id="processBtn" type="button" class="primary">Process Data</button>
+          </div>
+        </header>
+
+        <section id="overview" class="summary-grid" aria-label="Summary">
+          <article class="metric">
+            <span>Company</span>
+            <strong id="companyName">Not processed</strong>
+          </article>
+          <article class="metric">
+            <span>Transactions</span>
+            <strong id="transactionCount">0</strong>
+          </article>
+          <article class="metric">
+            <span>Auto Approved</span>
+            <strong id="autoApprovedCount">0</strong>
+          </article>
+          <article class="metric warning">
+            <span>Needs Attention</span>
+            <strong id="reviewCount">0</strong>
+          </article>
+        </section>
+
+        <section class="workspace-grid">
+          <div class="input-panel">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Input</p>
+                <h2>Company Data</h2>
+              </div>
+              <span>JSON</span>
+            </div>
+            <textarea id="requestEditor" spellcheck="false"></textarea>
+            <p id="formMessage" class="form-message"></p>
+          </div>
+
+          <div class="review-panel">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">CA Review</p>
+                <h2>Review Summary</h2>
+              </div>
+            </div>
+            <ul id="reviewSummary" class="review-list">
+              <li>Load sample data, then process it.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section id="transactions" class="data-section">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">AI Classification</p>
+              <h2>Transactions</h2>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Date</th>
+                  <th>Description</th>
+                  <th>Amount</th>
+                  <th>Ledger</th>
+                  <th>Type</th>
+                  <th>Status</th>
+                  <th>Reason</th>
+                </tr>
+              </thead>
+              <tbody id="classificationRows">
+                <tr><td colspan="7">No classifications yet.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="journals" class="data-section">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Double Entry</p>
+              <h2>Journal Entries</h2>
+            </div>
+          </div>
+          <div id="journalEntries" class="journal-list">
+            <p class="empty-state">No journal entries yet.</p>
+          </div>
+        </section>
+
+        <section id="statements" class="statement-grid">
+          <article class="statement">
+            <h2>Income Statement</h2>
+            <dl id="incomeStatement"></dl>
+          </article>
+          <article class="statement">
+            <h2>Balance Sheet</h2>
+            <dl id="balanceSheet"></dl>
+          </article>
+          <article class="statement">
+            <h2>Cash Flow Statement</h2>
+            <dl id="cashFlowStatement"></dl>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,74 @@
+@AccountingAPI_HostAddress = http://localhost:5271
+
+GET {{AccountingAPI_HostAddress}}/api/accounting-assistant/sample
+Accept: application/json
+
+###
+
+POST {{AccountingAPI_HostAddress}}/api/accounting-assistant/classify
+Content-Type: application/json
+
+{
+  "date": "2026-04-09",
+  "description": "AWS cloud hosting charges",
+  "amount": -6500,
+  "counterparty": "Amazon Web Services",
+  "referenceNumber": "AWS-APR"
+}
+
+###
+
+POST {{AccountingAPI_HostAddress}}/api/accounting-assistant/process
+Content-Type: application/json
+
+{
+  "companyName": "Demo Trading Pvt Ltd",
+  "startingCash": 250000,
+  "transactions": [
+    {
+      "date": "2026-04-01",
+      "description": "Owner capital introduced",
+      "amount": 300000,
+      "counterparty": "Owner",
+      "referenceNumber": "CAP-001"
+    },
+    {
+      "date": "2026-04-03",
+      "description": "Product sale invoice to ABC Retail",
+      "amount": 185000,
+      "counterparty": "ABC Retail",
+      "referenceNumber": "INV-001"
+    },
+    {
+      "date": "2026-04-05",
+      "description": "Purchase of goods from Global Traders",
+      "amount": -72000,
+      "counterparty": "Global Traders",
+      "referenceNumber": "PUR-014"
+    },
+    {
+      "date": "2026-04-07",
+      "description": "Office rent paid",
+      "amount": -28000,
+      "counterparty": "City Workspace",
+      "referenceNumber": "RENT-APR"
+    },
+    {
+      "date": "2026-04-09",
+      "description": "AWS cloud hosting charges",
+      "amount": -6500,
+      "counterparty": "Amazon Web Services",
+      "referenceNumber": "AWS-APR"
+    },
+    {
+      "date": "2026-04-15",
+      "description": "Cash withdrawal for miscellaneous expenses",
+      "amount": -25000,
+      "counterparty": "Bank"
+    }
+  ],
+  "otherCurrentAssets": 50000,
+  "otherNonCurrentAssets": 150000,
+  "otherCurrentLiabilities": 40000,
+  "ownerCapital": 410000
+}
